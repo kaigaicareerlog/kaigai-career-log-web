@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 17,
+  "revision": 18,
   "entries": [
     {
       "guid": "e43ae872-c683-4586-ba40-06c1fd852fd9",
@@ -44,11 +44,13 @@
     {
       "guid": "501998ad-bff1-480e-ac34-656e76e003db",
       "issueNumber": 64,
-      "status": "main_in_flight",
+      "status": "reply_pending",
       "mainText": "🎧Podcast新エピソード公開\n\n2度のレイオフも糧に米AI企業のデザイナーへ！“計画しすぎず一歩踏み出す”北米キャリア論（後半）#73\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
       "replyText": "Apple\nhttps://podcasts.apple.com/us/podcast/2%E5%BA%A6%E3%81%AE%E3%83%AC%E3%82%A4%E3%82%AA%E3%83%95%E3%82%82%E7%B3%A7%E3%81%AB%E7%B1%B3ai%E4%BC%81%E6%A5%AD%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%B8-%E8%A8%88%E7%94%BB%E3%81%97%E3%81%99%E3%81%8E%E3%81%9A%E4%B8%80%E6%AD%A9%E8%B8%8F%E3%81%BF%E5%87%BA%E3%81%99-%E5%8C%97%E7%B1%B3%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E8%AB%96-%E5%BE%8C%E5%8D%8A-73/id1818019572?i=1000804737737&uo=4\n\nSpotify\nhttps://open.spotify.com/episode/2MdPRJRVoRMSLwp2ci3YWH\n\nYoutube\nhttps://www.youtube.com/watch?v=vhdc4pYArIQ\n\nAmazon Music\nhttps://music.amazon.co.jp/podcasts/118b5e6b-1f97-4c62-97a5-754714381b40/episodes/9f93ee1a-6d4b-4538-b2c7-531e3a0d77c9/%E6%B5%B7%E5%A4%96%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%83%AD%E3%82%B0-2%E5%BA%A6%E3%81%AE%E3%83%AC%E3%82%A4%E3%82%AA%E3%83%95%E3%82%82%E7%B3%A7%E3%81%AB%E7%B1%B3ai%E4%BC%81%E6%A5%AD%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%B8%EF%BC%81%E2%80%9C%E8%A8%88%E7%94%BB%E3%81%97%E3%81%99%E3%81%8E%E3%81%9A%E4%B8%80%E6%AD%A9%E8%B8%8F%E3%81%BF%E5%87%BA%E3%81%99%E2%80%9D%E5%8C%97%E7%B1%B3%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E8%AB%96%EF%BC%88%E5%BE%8C%E5%8D%8A%EF%BC%89-73\n\n文字起こし・聴きどころ\nhttps://kaigaicareerlog.com/episodes/501998ad-bff1-480e-ac34-656e76e003db/",
-      "updatedAt": "2026-11-30T04:36:17.904Z",
-      "inFlightRunId": "46354266334-1"
+      "updatedAt": "2026-11-30T04:36:20.188Z",
+      "postedMainText": "🎧Podcast新エピソード公開\n\n2度のレイオフも糧に米AI企業のデザイナーへ！“計画しすぎず一歩踏み出す”北米キャリア論（後半）#73\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
+      "mainTweetId": "2127260414178468165",
+      "shareImageSha256": "0171b413674e5781469f92c642e02e4815ffff754d9f512b032b09635a3cfec7"
     }
   ]
 }
