@@ -523,6 +523,30 @@
     ],
     "reviewed": false
   },
+  "501998ad-bff1-480e-ac34-656e76e003db": {
+    "guests": [
+      {
+        "name": "Taka",
+        "position": "ブランドデザイナー",
+        "company": "DataVisor"
+      }
+    ],
+    "roles": [
+      "designer"
+    ],
+    "countries": [
+      "canada"
+    ],
+    "cities": [
+      "vancouver"
+    ],
+    "topics": [
+      "layoff",
+      "job-change",
+      "startup"
+    ],
+    "reviewed": false
+  },
   "56929b5c-abb6-4d03-a449-7d49b9f34bea": {
     "guests": [
       {
