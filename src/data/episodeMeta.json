@@ -527,7 +527,7 @@
     "guests": [
       {
         "name": "Taka",
-        "position": "ブランドデザイナー",
+        "position": "デザイナー",
         "company": "DataVisor"
       }
     ],
@@ -542,8 +542,8 @@
     ],
     "topics": [
       "layoff",
-      "job-change",
-      "startup"
+      "salary",
+      "job-hunting"
     ],
     "reviewed": false
   },
