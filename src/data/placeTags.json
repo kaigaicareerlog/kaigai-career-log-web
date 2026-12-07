@@ -1,5 +1,15 @@
 {
-  "countries": [],
+  "countries": [
+    {
+      "slug": "france",
+      "label": "フランス",
+      "aliases": [
+        "france"
+      ],
+      "lat": 46.2276,
+      "lon": 2.2137
+    }
+  ],
   "cities": [
     {
       "slug": "auckland",
