@@ -604,7 +604,7 @@
     "guests": [
       {
         "name": "ともや",
-        "position": "フロントエンド・モバイルエンジニア",
+        "position": "フロントエンドエンジニア",
         "company": null
       }
     ],
@@ -612,14 +612,12 @@
       "engineer"
     ],
     "countries": [
-      "canada",
-      "france"
+      "canada"
     ],
     "cities": [],
     "topics": [
       "visa",
       "job-change",
-      "english",
       "return-to-japan"
     ],
     "reviewed": false
