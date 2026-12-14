@@ -57,10 +57,11 @@
     ]
   },
   "2026-12": {
-    "audioSeconds": 2754,
-    "estimatedUsd": 0.2479,
+    "audioSeconds": 5643,
+    "estimatedUsd": 0.5079,
     "episodes": [
-      "57df8e93-6b8e-44e1-8725-1438c853e2a6"
+      "57df8e93-6b8e-44e1-8725-1438c853e2a6",
+      "4d1028e1-d901-4c28-ac33-12718f1cfb16"
     ]
   }
 }
