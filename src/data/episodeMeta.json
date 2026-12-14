@@ -501,7 +501,7 @@
     "guests": [
       {
         "name": "ともや",
-        "position": "フロントエンド・モバイルエンジニア",
+        "position": "エンジニア",
         "company": null
       }
     ],
@@ -511,11 +511,13 @@
     "countries": [
       "canada"
     ],
-    "cities": [],
+    "cities": [
+      "vancouver"
+    ],
     "topics": [
       "english",
-      "visa",
       "job-hunting",
+      "local-hire",
       "return-to-japan",
       "networking"
     ],
@@ -638,7 +640,9 @@
     "countries": [
       "canada"
     ],
-    "cities": [],
+    "cities": [
+      "vancouver"
+    ],
     "topics": [
       "visa",
       "job-change",
