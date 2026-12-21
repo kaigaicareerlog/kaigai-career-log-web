@@ -2119,6 +2119,30 @@
     ],
     "reviewed": false
   },
+  "fcb27d07-ca91-4fdf-8e6a-0ba403c1b17c": {
+    "guests": [
+      {
+        "name": "Kohei",
+        "position": "エンジニア",
+        "company": null
+      }
+    ],
+    "roles": [
+      "engineer"
+    ],
+    "countries": [
+      "usa"
+    ],
+    "cities": [
+      "san-francisco"
+    ],
+    "topics": [
+      "english",
+      "study-abroad",
+      "job-change"
+    ],
+    "reviewed": false
+  },
   "fff05294-4f54-4e0f-a290-490b01bb949a": {
     "guests": [
       {
