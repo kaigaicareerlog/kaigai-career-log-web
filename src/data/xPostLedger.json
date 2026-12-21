@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 34,
+  "revision": 35,
   "entries": [
     {
       "guid": "e43ae872-c683-4586-ba40-06c1fd852fd9",
@@ -83,14 +83,15 @@
     {
       "guid": "fcb27d07-ca91-4fdf-8e6a-0ba403c1b17c",
       "issueNumber": 67,
-      "status": "reply_in_flight",
+      "status": "published",
       "mainText": "🎧Podcast新エピソード公開\n\n英語ゼロからGoogleエンジニアへ！高校で渡米、遠回りしてたどり着いたシリコンバレー（前半）#76\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
       "replyText": "Apple\nhttps://podcasts.apple.com/us/podcast/%E8%8B%B1%E8%AA%9E%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89google%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%B8-%E9%AB%98%E6%A0%A1%E3%81%A7%E6%B8%A1%E7%B1%B3-%E9%81%A0%E5%9B%9E%E3%82%8A%E3%81%97%E3%81%A6%E3%81%9F%E3%81%A9%E3%82%8A%E7%9D%80%E3%81%84%E3%81%9F%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%83%90%E3%83%AC%E3%83%BC-%E5%89%8D%E5%8D%8A-76/id1818019572?i=1000808571799&uo=4\n\nSpotify\nhttps://open.spotify.com/episode/26DuR9fbI27UwZ1sbVGjzm\n\nYoutube\nhttps://www.youtube.com/watch?v=khKNha3eESw\n\nAmazon Music\nhttps://music.amazon.co.jp/podcasts/118b5e6b-1f97-4c62-97a5-754714381b40/episodes/535bf5f9-1c9d-4641-910e-35472a439532/null-google76\n\n文字起こし・聴きどころ\nhttps://kaigaicareerlog.com/episodes/fcb27d07-ca91-4fdf-8e6a-0ba403c1b17c/",
-      "updatedAt": "2026-12-21T17:46:45.635Z",
+      "updatedAt": "2026-12-21T17:46:47.582Z",
       "postedMainText": "🎧Podcast新エピソード公開\n\n英語ゼロからGoogleエンジニアへ！高校で渡米、遠回りしてたどり着いたシリコンバレー（前半）#76\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
+      "postedReplyText": "Apple\nhttps://podcasts.apple.com/us/podcast/%E8%8B%B1%E8%AA%9E%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89google%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%B8-%E9%AB%98%E6%A0%A1%E3%81%A7%E6%B8%A1%E7%B1%B3-%E9%81%A0%E5%9B%9E%E3%82%8A%E3%81%97%E3%81%A6%E3%81%9F%E3%81%A9%E3%82%8A%E7%9D%80%E3%81%84%E3%81%9F%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%83%90%E3%83%AC%E3%83%BC-%E5%89%8D%E5%8D%8A-76/id1818019572?i=1000808571799&uo=4\n\nSpotify\nhttps://open.spotify.com/episode/26DuR9fbI27UwZ1sbVGjzm\n\nYoutube\nhttps://www.youtube.com/watch?v=khKNha3eESw\n\nAmazon Music\nhttps://music.amazon.co.jp/podcasts/118b5e6b-1f97-4c62-97a5-754714381b40/episodes/535bf5f9-1c9d-4641-910e-35472a439532/null-google76\n\n文字起こし・聴きどころ\nhttps://kaigaicareerlog.com/episodes/fcb27d07-ca91-4fdf-8e6a-0ba403c1b17c/",
       "mainTweetId": "2135069468464484410",
-      "shareImageSha256": "fadf9c4b07198291f6a24c7980117383b86a425d1221b1b75eeb2e99b5d6f324",
-      "inFlightRunId": "50861519594-1"
+      "replyTweetId": "2135069484281217080",
+      "shareImageSha256": "fadf9c4b07198291f6a24c7980117383b86a425d1221b1b75eeb2e99b5d6f324"
     }
   ]
 }
