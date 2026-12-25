@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 38,
+  "revision": 39,
   "entries": [
     {
       "guid": "e43ae872-c683-4586-ba40-06c1fd852fd9",
@@ -96,11 +96,13 @@
     {
       "guid": "3117a8fa-c925-40dd-91ae-8c8920398da0",
       "issueNumber": 68,
-      "status": "main_in_flight",
+      "status": "reply_pending",
       "mainText": "🎧Podcast新エピソード公開\n\n【特別回】給料未払いから年収1600万、そして1年半後は？半年ごとにチームが変わり「エンジニア」の肩書きもなくなる会社で働くYugoさんの2026年\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
       "replyText": "Apple\nhttps://podcasts.apple.com/us/podcast/%E7%89%B9%E5%88%A5%E5%9B%9E-%E7%B5%A6%E6%96%99%E6%9C%AA%E6%89%95%E3%81%84%E3%81%8B%E3%82%89%E5%B9%B4%E5%8F%8E1600%E4%B8%87-%E3%81%9D%E3%81%97%E3%81%A61%E5%B9%B4%E5%8D%8A%E5%BE%8C%E3%81%AF-%E5%8D%8A%E5%B9%B4%E3%81%94%E3%81%A8%E3%81%AB%E3%83%81%E3%83%BC%E3%83%A0%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8A-%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2-%E3%81%AE%E8%82%A9%E6%9B%B8%E3%81%8D%E3%82%82%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8B%E4%BC%9A%E7%A4%BE%E3%81%A7%E5%83%8D%E3%81%8Fyugo%E3%81%95%E3%82%93%E3%81%AE2026%E5%B9%B4/id1818019572?i=1000809322563&uo=4\n\nSpotify\nhttps://open.spotify.com/episode/2LjxHgMFEoDyFrOsyLXYe2\n\nYoutube\nhttps://www.youtube.com/watch?v=nQLMDvtZh1Q\n\nAmazon Music\nhttps://music.amazon.co.jp/podcasts/118b5e6b-1f97-4c62-97a5-754714381b40/episodes/d8a74895-786f-4249-98f5-dd6ef98fd9bd/null-16001yugo2026\n\n文字起こし・聴きどころ\nhttps://kaigaicareerlog.com/episodes/3117a8fa-c925-40dd-91ae-8c8920398da0/",
-      "updatedAt": "2026-12-25T03:16:00.515Z",
-      "inFlightRunId": "51715534203-1"
+      "updatedAt": "2026-12-25T03:16:02.572Z",
+      "postedMainText": "🎧Podcast新エピソード公開\n\n【特別回】給料未払いから年収1600万、そして1年半後は？半年ごとにチームが変わり「エンジニア」の肩書きもなくなる会社で働くYugoさんの2026年\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
+      "mainTweetId": "2136299904095936784",
+      "shareImageSha256": "a80b440f71b7fd58c3ac0238d515044b17afa8d70e1c4072e2a02bf297fb8768"
     }
   ]
 }
