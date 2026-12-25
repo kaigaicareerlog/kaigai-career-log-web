@@ -322,6 +322,31 @@
     ],
     "reviewed": false
   },
+  "3117a8fa-c925-40dd-91ae-8c8920398da0": {
+    "guests": [
+      {
+        "name": "Yugo",
+        "position": "エンジニア",
+        "company": null
+      }
+    ],
+    "roles": [
+      "engineer"
+    ],
+    "countries": [
+      "canada"
+    ],
+    "cities": [
+      "vancouver"
+    ],
+    "topics": [
+      "salary",
+      "layoff",
+      "ai",
+      "work-style"
+    ],
+    "reviewed": false
+  },
   "33115e65-8fd7-4b72-98bd-62adc4124b7a": {
     "guests": [
       {

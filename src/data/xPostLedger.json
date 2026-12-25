@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 35,
+  "revision": 36,
   "entries": [
     {
       "guid": "e43ae872-c683-4586-ba40-06c1fd852fd9",
@@ -92,6 +92,14 @@
       "mainTweetId": "2135069468464484410",
       "replyTweetId": "2135069484281217080",
       "shareImageSha256": "fadf9c4b07198291f6a24c7980117383b86a425d1221b1b75eeb2e99b5d6f324"
+    },
+    {
+      "guid": "3117a8fa-c925-40dd-91ae-8c8920398da0",
+      "issueNumber": 68,
+      "status": "awaiting_approval",
+      "mainText": "🎧Podcast新エピソード公開\n\n【特別回】給料未払いから年収1600万、そして1年半後は？半年ごとにチームが変わり「エンジニア」の肩書きもなくなる会社で働くYugoさんの2026年\n\nHost\n@togashi_ryo, @onepercentdsgn, @Isobe_Hiroshi\n\n#海外 #海外就職 #キャリア #kaigaicareerlog #ポッドキャスト",
+      "replyText": "Spotify\nhttps://open.spotify.com/episode/2LjxHgMFEoDyFrOsyLXYe2\n\nYoutube\nhttps://www.youtube.com/watch?v=nQLMDvtZh1Q\n\nAmazon Music\nhttps://music.amazon.co.jp/podcasts/118b5e6b-1f97-4c62-97a5-754714381b40/episodes/d8a74895-786f-4249-98f5-dd6ef98fd9bd/null-16001yugo2026\n\n文字起こし・聴きどころ\nhttps://kaigaicareerlog.com/episodes/3117a8fa-c925-40dd-91ae-8c8920398da0/",
+      "updatedAt": "2026-12-25T02:53:08.285Z"
     }
   ]
 }
