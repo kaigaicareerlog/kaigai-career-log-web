@@ -1182,10 +1182,15 @@
   },
   "8d9c14f9-d3a2-44f6-9fda-3feca7dde5a2": {
     "guests": [],
-    "roles": [],
+    "roles": [
+      "engineer"
+    ],
     "countries": [],
     "cities": [],
-    "topics": [],
+    "topics": [
+      "ai",
+      "work-style"
+    ],
     "reviewed": false
   },
   "8ea34305-ab5c-404f-993c-05d3164e9e35": {
